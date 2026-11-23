@@ -15,11 +15,11 @@ Bienvenido a la wiki del repositorio correspondiente al **Problema 2: Determinac
 
 Conforme al modelo de rotación colaborativa entre problemas:
 
-| Paso | Descripción | Rama Git / Fichero | Pareja Responsable |
+| Paso | Descripción | Rama Git / Fichero | Responsables |
 | :--- | :--- | :--- | :--- |
-| **Paso 1** | Implementación del programa en Maven (lógica de dominio y CLI) | Rama `develop` | *[Pareja asignada]* |
-| **Paso 2** | Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P2.pdf` | *[Pareja asignada]* |
-| **Paso 3** | Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | *[Pareja asignada]* |
+| **Paso 1** | Implementación del programa en Maven (lógica de dominio y CLI) | Rama `develop` | **Sub-equipo 2:** Gabriel Martín García-Aranda y Miguel Ángel León Mata |
+| **Paso 2** | Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P2.pdf` | **Sub-equipo 3:** Pedro Molero Arenas, Rubén León Castellanos y Javier Prieto Jaime |
+| **Paso 3** | Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 1:** Óscar Aceña Herrera y Rodrigo Juanes Díaz-Carralero |
 
 ---
 
