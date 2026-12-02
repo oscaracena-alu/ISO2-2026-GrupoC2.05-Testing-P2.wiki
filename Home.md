@@ -19,7 +19,7 @@ Conforme al modelo de rotación colaborativa entre problemas:
 | :--- | :--- | :--- | :--- |
 | **Paso 1** | ✅ Implementación del programa en Maven (lógica de dominio y CLI) | Rama `develop` | **Sub-equipo 2:** Gabriel Martín García-Aranda y Miguel Ángel León Mata |
 | **Paso 2** | ✅ Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P2.pdf` | **Sub-equipo 3:** Pedro Molero Arenas, Rubén León Castellanos y Javier Prieto Jaime |
-| **Paso 3** | ⏳ Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 1:** Óscar Aceña Herrera y Rodrigo Juanes Díaz-Carralero |
+| **Paso 3** | ✅ Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 1:** Óscar Aceña Herrera y Rodrigo Juanes Díaz-Carralero |
 
 > **Leyenda de estado:** ✅ Completado | 🟡 En progreso | ⏳ Pendiente
 
@@ -45,15 +45,18 @@ Conforme al modelo de rotación colaborativa entre problemas:
 * **Umbral exigido:** Cobertura $\ge 80\%$ en métodos críticos de negocio.
 
 ### Resumen de Ejecución de Pruebas (Surefire)
-* **Total de pruebas ejecutadas:** *[Pendiente]*
-* **Pruebas superadas:** *[Pendiente]*
+* **Total de pruebas ejecutadas:** 223 (221 en `TipologiaBecaTest` desde `casos_p2.csv` + 2 en `EstudianteTest`)
+* **Pruebas superadas:** 223
 * **Fallos / Errores:** 0
 
 ### Resultados de Cobertura de Código (JaCoCo)
 
 | Paquete / Clase | % Instrucciones | % Ramas | % Líneas | % Métodos | Estado |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| *[Paquetes / Clases bajo prueba]* | *—* | *—* | *—* | *—* | ⏳ Pendiente de ejecución |
-| **Total Proyecto** | **—** | **—** | **—** | **—** | ⏳ Pendiente de ejecución |
+| `domain.TipologiaBeca` | 100 % (128/128) | 100 % (40/40) | 100 % (27/27) | 100 % (2/2) | ✅ |
+| `domain.Estudiante` | 100 % (56/56) | — | 100 % (24/24) | 100 % (12/12) | ✅ |
+| `domain.Beca` | 100 % (33/33) | — | 100 % (6/6) | 100 % (1/1) | ✅ |
+| `exceptions.*` (5 clases) | 100 % (20/20) | — | 100 % (10/10) | 100 % (5/5) | ✅ |
+| **Total Proyecto** | **100 % (237/237)** | **100 % (40/40)** | **100 % (67/67)** | **100 % (20/20)** | **✅ Superado ($\ge 80\%$)** |
 
-> *(Una vez finalizado el Paso 3, se adjuntará aquí captura o tabla definitiva del reporte generado en `target/site/jacoco/index.html`).*
+![Informe de cobertura JaCoCo](test-coverage.png)
