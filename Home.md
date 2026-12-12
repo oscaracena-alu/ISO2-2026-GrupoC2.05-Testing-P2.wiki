@@ -60,3 +60,14 @@ Conforme al modelo de rotación colaborativa entre problemas:
 | **Total Proyecto** | **100 % (237/237)** | **100 % (40/40)** | **100 % (67/67)** | **100 % (20/20)** | **✅ Superado ($\ge 80\%$)** |
 
 ![Informe de cobertura JaCoCo](test-coverage.png)
+
+---
+
+## 🤖 Uso de Inteligencia Artificial
+
+* **Herramientas y modelos:** **Antigravity (Gemini 4 Hydrogen)** (Sub-equipo 1), **Claude** y **ChatGPT** (Sub-equipos 2 y 3). Servicios en la nube, sin cuantización local.
+* **Forma de trabajo (*Man-in-the-Loop*):** Validación previa de cada tarea antes de escribir código o casos de prueba, ajuste frente a las suposiciones S1–S6, generación asistida y validación final de los 223 tests y cobertura.
+* **Aplicación por fase:**
+  * **Paso 1 (Implementación Maven):** Asistencia en clases de dominio y validaciones (Claude / ChatGPT).
+  * **Paso 2 (Diseño teórico y LaTeX):** Apoyo en particiones, AVL, `casos_p2.csv`, verificación *pairwise*/MC/DC y memoria (Claude / ChatGPT).
+  * **Paso 3 (JUnit y JaCoCo):** Asistencia en pruebas parametrizadas JUnit 5 sobre `casos_p2.csv` y análisis de cobertura JaCoCo al 100 % (Antigravity / Gemini 4 Hydrogen).
